@@ -5,15 +5,26 @@
 # In Ruby, there are different *types* of data:
 
 # Numbers
-
+#puts 3 + 4
+#puts 3 * 4
+#puts 5/2.0
 # Non-numbers
-
+#puts "hello, world!"
 # True, False
 
 # Nothing
 
 # Variables
+x = 2
+y = 5
+puts x + y
+
+name = "Ben"
+
+#puts "Hello, " + name 
+puts "Hello, #{name}"
 
 # Combine strings and variables
 
 # String manipulation
+puts name.upcase
